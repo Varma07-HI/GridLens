@@ -1,0 +1,30 @@
+{
+  "test_period": [
+    "2010-04-01 00:00:00",
+    "2010-11-26 20:00:00"
+  ],
+  "n_test_hours": 5173,
+  "naive_24": {
+    "MAE": 0.508715033468748,
+    "RMSE": 0.7552852901109011
+  },
+  "naive_168": {
+    "MAE": 0.546630557660026,
+    "RMSE": 0.7919018429589635
+  },
+  "xgboost": {
+    "MAE": 0.4205880827704513,
+    "RMSE": 0.5731132804407826
+  },
+  "random_forest": {
+    "MAE": 0.4238483248835574,
+    "RMSE": 0.5824464797738925
+  },
+  "chosen_depths": {
+    "xgboost": 8,
+    "random_forest": "12"
+  },
+  "mae_improvement_vs_naive_24_pct": 17.32344139653004,
+  "rmse_improvement_vs_naive_24_pct": 24.11962897402246,
+  "mae_improvement_vs_naive_168_pct": 23.058073341001577
+}

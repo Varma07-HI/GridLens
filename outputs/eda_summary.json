@@ -1,0 +1,17 @@
+{
+  "hours_analysed": 34180,
+  "avg_hourly_kwh": 1.0915192713086472,
+  "avg_daily_kwh": 26.187015793065996,
+  "peak_hours": [
+    20,
+    21,
+    19
+  ],
+  "peak_hour_avg_kwh": 1.8990729520883258,
+  "lowest_hour_avg_kwh": 0.44369474248171425,
+  "baseline_kwh_per_hour_1to5am_median": 0.33053333333333335,
+  "idle_kwh_per_hour_p5": 0.23149666666666668,
+  "baseline_share_of_daily_pct": 30.292875151129323,
+  "weekday_avg_hourly_kwh": 1.0356949543968712,
+  "weekend_avg_hourly_kwh": 1.23317737543232
+}
