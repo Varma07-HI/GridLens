@@ -10,7 +10,7 @@
 ![scikit-learn](https://img.shields.io/badge/Anomaly-Isolation_Forest-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
-**[🔗 Live app](https://gridlens.streamlit.app/)** · **[📄 One-page summary](docs/GridLens_Summary.pdf)**
+**[🔗 Live app](https://gridlens.streamlit.app/)**
 
 ![GridLens dashboard: forecast vs actual with anomaly markers](docs/forecast_tab.png)
 
